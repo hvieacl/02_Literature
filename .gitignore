@@ -1,0 +1,22 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Office temporary files
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# Local backups
+*.bak
+*.backup
+*.backup-*
+文献整理/*.backup-*.xlsx
+
+# Local paper PDFs.
+# Keep these local unless the repository is private and upload rights are clear.
+papers/**/*.pdf
